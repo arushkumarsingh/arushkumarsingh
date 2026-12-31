@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://arushkumarsingh.github.io",
+    url: "https://arushkumarsingh.com",
     title: "Arush Kumar Singh | Aerospace Engineer & AI Infrastructure",
     description:
       "Aerospace engineer building at the edge of hardware and AI. IIT Kanpur graduate working across AI infrastructure, real-time telemetry, aerospace, and physical systems.",

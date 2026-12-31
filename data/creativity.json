@@ -41,17 +41,14 @@
   },
   {
     "id": "viral-video",
-    "title": "Viral YouTube Video (138k+ Views)",
-    "description": "Created and published a viral video that organically crossed 138,000+ views on YouTube.",
+    "title": "Woh Din",
+    "description": "I edited this video about hostel life at IIT Kanpur. It reached 138,000 views on YouTube.",
     "links": [
       {
         "label": "Watch on YouTube",
-        "url": "https://youtu.be/EDcapF6JyME?si=x5BJ-awRKGTr4tON"
+        "url": "https://www.youtube.com/watch?v=EDcapF6JyME"
       }
     ],
-    "highlights": [
-      "138k+ Views",
-      "Organic Reach"
-    ]
+    "highlights": ["Video Editing"]
   }
 ]

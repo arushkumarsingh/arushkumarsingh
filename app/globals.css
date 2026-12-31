@@ -2,35 +2,58 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-destructive: var(--destructive);
+  --color-ring: var(--ring);
+}
+
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 220 20% 10%;
-    --card: 0 0% 100%;
-    --card-foreground: 220 20% 10%;
-    --muted: 210 16% 96%;
-    --muted-foreground: 215 16% 35%;
-    --border: 210 14% 85%;
-    --accent: 211 100% 32%; /* al-folio academic blue #004da8 */
-    --accent-hover: 211 100% 22%;
+    --background: hsl(0 0% 100%);
+    --foreground: hsl(220 20% 10%);
+    --card: hsl(0 0% 100%);
+    --card-foreground: hsl(220 20% 10%);
+    --muted: hsl(210 16% 96%);
+    --muted-foreground: hsl(215 16% 35%);
+    --border: hsl(210 14% 85%);
+    --accent: hsl(211 100% 32%); /* al-folio academic blue #004da8 */
+    --accent-hover: hsl(211 100% 22%);
+    --primary: hsl(243 75% 57%);
+    --secondary: hsl(188 87% 32%);
+    --destructive: hsl(0 72% 42%);
+    --ring: var(--primary);
   }
 
   .dark {
-    --background: 0 0% 7%;
-    --foreground: 0 0% 91%;
-    --card: 0 0% 11%;
-    --card-foreground: 0 0% 91%;
-    --muted: 0 0% 15%;
-    --muted-foreground: 0 0% 65%;
-    --border: 0 0% 18%;
-    --accent: 196 79% 55%; /* al-folio dark mode cyan/blue #33b5e5 */
-    --accent-hover: 196 79% 65%;
+    --background: hsl(0 0% 7%);
+    --foreground: hsl(0 0% 91%);
+    --card: hsl(0 0% 11%);
+    --card-foreground: hsl(0 0% 91%);
+    --muted: hsl(0 0% 15%);
+    --muted-foreground: hsl(0 0% 65%);
+    --border: hsl(0 0% 18%);
+    --accent: hsl(196 79% 55%); /* al-folio dark mode cyan/blue #33b5e5 */
+    --accent-hover: hsl(196 79% 65%);
+    --primary: hsl(190 86% 53%);
+    --secondary: hsl(255 91% 76%);
+    --destructive: hsl(0 85% 70%);
+    --ring: var(--primary);
   }
 }
 
 body {
-  background-color: hsl(var(--background));
-  color: hsl(var(--foreground));
+  background-color: var(--background);
+  color: var(--foreground);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   transition:
     background-color 0.2s ease,
@@ -92,12 +115,12 @@ body {
 
 /* al-folio link hover effect */
 .al-link {
-  color: hsl(var(--accent));
+  color: var(--accent);
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .al-link:hover {
-  color: hsl(var(--accent-hover));
+  color: var(--accent-hover);
   text-decoration: underline;
 }

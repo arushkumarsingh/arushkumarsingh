@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
+import { RabbitHoles } from "@/components/RabbitHoles";
 import profileData from "@/data/profile.json";
 import projectsData from "@/data/projects.json";
 import creativityData from "@/data/creativity.json";
@@ -730,6 +731,7 @@ export default function Home() {
           </div>
         </div>
       )}
+      <RabbitHoles />
     </div>
   );
 }
