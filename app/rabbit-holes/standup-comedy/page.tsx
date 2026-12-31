@@ -15,6 +15,7 @@ export default function Page() {
           <br />
           <a href="https://www.facebook.com/humourhouseiitk/">Facebook @humourhouseiitk</a>
         </p>
+        <p>DM me if you want to see my standup clips.</p>
       </article>
     </RabbitHolePage>
   );
