@@ -11,8 +11,9 @@ export default function Page() {
       <article className="max-w-prose space-y-4 text-base leading-relaxed [&_a]:text-indigo-700 [&_a]:underline [&_a]:underline-offset-4 dark:[&_a]:text-cyan-400">
         <p>I founded the Humor House Club at IIT Kanpur.</p>
         <p>
-          The club is on <a href="https://www.instagram.com/humourhouseiitk/">Instagram</a> and{" "}
-          <a href="https://www.facebook.com/humourhouseiitk/">Facebook</a>.
+          <a href="https://www.instagram.com/humourhouseiitk/">Instagram @humourhouseiitk</a>
+          <br />
+          <a href="https://www.facebook.com/humourhouseiitk/">Facebook @humourhouseiitk</a>
         </p>
       </article>
     </RabbitHolePage>
