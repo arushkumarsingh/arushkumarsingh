@@ -18,6 +18,24 @@ const detailPhotos = [
   },
 ];
 
+const drawings = [
+  {
+    file: "cad-water-tank.png",
+    alt: "Isometric CAD view showing the six sides and panel seams of the water tank",
+    caption: "The hexagonal water tank.",
+  },
+  {
+    file: "cad-cone-mount.png",
+    alt: "Isometric CAD view of a shaft assembly with a circular flange at one end and a support plate at the other",
+    caption: "The cone mount and drive shaft.",
+  },
+  {
+    file: "cad-cone.png",
+    alt: "Isometric CAD view of the cone looking into its hollow base, with bolt holes around the centre opening",
+    caption: "The cone and its bolt pattern.",
+  },
+];
+
 export const metadata = { title };
 
 export default function Page() {
@@ -61,6 +79,27 @@ export default function Page() {
             </figure>
           ))}
         </div>
+
+        <section className="space-y-3">
+          <h2 className="text-lg font-semibold">CAD drawings</h2>
+          <div className="grid gap-x-3 gap-y-4 min-[480px]:grid-cols-3">
+            {drawings.map(({ file, alt, caption }) => (
+              <figure key={file} className="max-w-xs space-y-2">
+                <a href={`${imagePath}/${file}`} className="block">
+                  <Image
+                    src={`${imagePath}/${file}`}
+                    alt={alt}
+                    width={900}
+                    height={750}
+                    sizes="(max-width: 479px) 100vw, (max-width: 672px) 33vw, 195px"
+                    className="h-auto w-full border border-border"
+                  />
+                </a>
+                <figcaption className="text-sm text-muted-foreground">{caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
       </article>
     </RabbitHolePage>
   );
