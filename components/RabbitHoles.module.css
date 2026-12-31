@@ -61,11 +61,6 @@
   --tilt: 2.5deg;
 }
 
-.links li:nth-child(9) {
-  grid-column: 1 / -1;
-  justify-self: center;
-}
-
 @media (min-width: 48rem) {
   .links {
     grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -121,5 +116,10 @@
     grid-column: 10 / 13;
     justify-self: end;
     margin-top: 0.375rem;
+  }
+
+  .links li:nth-child(10) {
+    grid-column: 4 / 10;
+    justify-self: center;
   }
 }

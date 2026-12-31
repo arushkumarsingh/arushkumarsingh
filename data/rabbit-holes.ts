@@ -8,4 +8,5 @@ export const rabbitHoles = {
   linguistics: { slug: "linguistics", title: "Linguistics" },
   youtube: { slug: "youtube", title: "YouTube" },
   memes: { slug: "memes", title: "Memes" },
+  standupComedy: { slug: "standup-comedy", title: "Standup Comedy" },
 } as const;
